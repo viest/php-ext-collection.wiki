@@ -1,9 +1,9 @@
 ###可用方法
 ******
-|^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|[map](#map)|[collapse](#collapse)|[avg](#avg)|[has](#has)|[max](#max)|[min](#min)|[toJson](#tojson)|[toArray](#toarray)|[take](#take)|[pluck](#pluck)|[where](#where)|
-|||||||||||
+|^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |^_^ |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|[map](#map)|[collapse](#collapse)|[avg](#avg)|[has](#has)|[max](#max)|[min](#min)|[toJson](#tojson)|[toArray](#toarray)|[take](#take)|[pluck](#pluck)|
+|[where](#where)||||||||||
 
 ******
 
