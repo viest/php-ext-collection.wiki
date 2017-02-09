@@ -13,7 +13,7 @@
 ******
 
 #### map
-遍历整个集合，并将key于val数值传入至回调函数；并且可以在回调函数中return来修改值；
+遍历整个集合，并将key与val数值传入至回调函数；并且可以在回调函数中return来修改值；
 ```php
 $vcollect = vcollect([1, 2, 3, 4]);
 $vcollect->map(function($key, $value) {
