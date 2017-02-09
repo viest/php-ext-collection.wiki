@@ -211,7 +211,7 @@ av(
 
     [
     'Taylor' => ['developer' => ['web' => ['back_end' => ['PHP', 'JAVA']], 'ios' => 'swift'], 'id' => 1],
-    'Abigail' => ['developer' => ['web' => ['back_end' => ['PHP', 'ASP']], 'ios' => 'object-c'], 'id' => 2]
+    'Abigail' => ['developer' => ['web' => ['back_end' => ['PHP', 'ASP']], 'ios' => 'oc'], 'id' => 2]
     ]
 );
 ```
