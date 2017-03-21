@@ -201,7 +201,7 @@ $vcollect->where('developer.name', 'Taylor')->toArray();
 //[ ['developer' => ['name' => 'Taylor'], 'id' => 2] ]
 ```
 ******
-###辅助函数
+### 辅助函数
 
 #### av
 快速获取数组值，并创建变量；
